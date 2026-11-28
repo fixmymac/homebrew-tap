@@ -3,7 +3,7 @@
 Homebrew casks for FixMyMac.
 
 ```bash
-brew install --cask kamalbuilds/tap/fixmymac
+brew install --cask fixmymac/tap/fixmymac
 ```
 
 FixMyMac is a menu-bar memory and swap watchdog for Apple silicon Macs on macOS 13 or later.
