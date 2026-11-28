@@ -1,6 +1,6 @@
 cask "fixmymac" do
-  version "0.3.2"
-  sha256 "9aa3a9afb4c8299ea769bdcb8b5d012990aab71280c61c4c0a0c6c4e305156aa"
+  version "0.3.1"
+  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
   url "https://github.com/kamalbuilds/ram-sentinel-releases/releases/download/v#{version}/FixMyMac.dmg"
   name "FixMyMac"
